@@ -1,0 +1,23 @@
+# Entorno reproducible (Windows, Linux o macOS de 64 bits): conda env create -f environment.yml
+# Se usa conda-forge porque fasttreeshap 0.1.6 no tiene paquete precompilado en pip para Python 3.12
+# y compilarlo exige un compilador de C++ (ver resultados/examen/B4_ejecucion_limpia.md).
+name: ids-shap-examen
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.13
+  - numpy=1.26.4
+  - pandas=3.0.3
+  - scikit-learn=1.5.2
+  - xgboost=2.1.4=cpu*
+  - shap=0.45.0=cpu*
+  - fasttreeshap=0.1.6
+  - numba=0.66.0
+  - scipy=1.17.1
+  - statsmodels=0.14.6
+  - scikit-posthocs=0.14.0
+  - psutil=7.2.2
+  - matplotlib=3.11.0
+  - openpyxl
+  - libblas=*=*openblas
+  - liblapack=*=*openblas

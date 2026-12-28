@@ -1,0 +1,187 @@
+[
+ {
+  "clase": "Backdoor_Malware",
+  "archivo": "CSV/CSV/Backdoor_Malware/Backdoor_Malware.pcap.csv",
+  "bytes": 664577
+ },
+ {
+  "clase": "Benign_Final",
+  "archivo": "CSV/CSV/Benign_Final/BenignTraffic.pcap.csv",
+  "bytes": 75100977
+ },
+ {
+  "clase": "Benign_Final",
+  "archivo": "CSV/CSV/Benign_Final/BenignTraffic1.pcap.csv",
+  "bytes": 61260813
+ },
+ {
+  "clase": "Benign_Final",
+  "archivo": "CSV/CSV/Benign_Final/BenignTraffic2.pcap.csv",
+  "bytes": 64200745
+ },
+ {
+  "clase": "Benign_Final",
+  "archivo": "CSV/CSV/Benign_Final/BenignTraffic3.pcap.csv",
+  "bytes": 26851364
+ },
+ {
+  "clase": "BrowserHijacking",
+  "archivo": "CSV/CSV/BrowserHijacking/BrowserHijacking.pcap.csv",
+  "bytes": 1207500
+ },
+ {
+  "clase": "CommandInjection",
+  "archivo": "CSV/CSV/CommandInjection/CommandInjection.pcap.csv",
+  "bytes": 1107913
+ },
+ {
+  "clase": "DDoS-ACK_Fragmentation",
+  "archivo": "CSV/CSV/DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation12.pcap.csv",
+  "bytes": 2099587
+ },
+ {
+  "clase": "DDoS-HTTP_Flood",
+  "archivo": "CSV/CSV/DDoS-HTTP_Flood/DDoS-HTTP_Flood-.pcap.csv",
+  "bytes": 6449785
+ },
+ {
+  "clase": "DDoS-ICMP_Flood",
+  "archivo": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood16.pcap.csv",
+  "bytes": 46172166
+ },
+ {
+  "clase": "DDoS-ICMP_Fragmentation",
+  "archivo": "CSV/CSV/DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation19.pcap.csv",
+  "bytes": 4362588
+ },
+ {
+  "clase": "DDoS-PSHACK_FLOOD",
+  "archivo": "CSV/CSV/DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood15.pcap.csv",
+  "bytes": 14866707
+ },
+ {
+  "clase": "DDoS-RSTFINFLOOD",
+  "archivo": "CSV/CSV/DDoS-RSTFINFLOOD/DDoS-RSTFINFlood15.pcap.csv",
+  "bytes": 11732085
+ },
+ {
+  "clase": "DDoS-SYN_Flood",
+  "archivo": "CSV/CSV/DDoS-SYN_Flood/DDoS-SYN_Flood15.pcap.csv",
+  "bytes": 26009693
+ },
+ {
+  "clase": "DDoS-SlowLoris",
+  "archivo": "CSV/CSV/DDoS-SlowLoris/DDoS-SlowLoris.pcap.csv",
+  "bytes": 5224322
+ },
+ {
+  "clase": "DDoS-SynonymousIP_Flood",
+  "archivo": "CSV/CSV/DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood13.pcap.csv",
+  "bytes": 23850442
+ },
+ {
+  "clase": "DDoS-TCP_Flood",
+  "archivo": "CSV/CSV/DDoS-TCP_Flood/DDoS-TCP_Flood17.pcap.csv",
+  "bytes": 17415966
+ },
+ {
+  "clase": "DDoS-UDP_Flood",
+  "archivo": "CSV/CSV/DDoS-UDP_Flood/DDoS-UDP_Flood20.pcap.csv",
+  "bytes": 14617665
+ },
+ {
+  "clase": "DDoS-UDP_Fragmentation",
+  "archivo": "CSV/CSV/DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation12.pcap.csv",
+  "bytes": 3422745
+ },
+ {
+  "clase": "DNS_Spoofing",
+  "archivo": "CSV/CSV/DNS_Spoofing/DNS_Spoofing.pcap.csv",
+  "bytes": 36833637
+ },
+ {
+  "clase": "DictionaryBruteForce",
+  "archivo": "CSV/CSV/DictionaryBruteForce/DictionaryBruteForce.pcap.csv",
+  "bytes": 2704325
+ },
+ {
+  "clase": "DoS-HTTP_Flood",
+  "archivo": "CSV/CSV/DoS-HTTP_Flood/DoS-HTTP_Flood1.pcap.csv",
+  "bytes": 6883853
+ },
+ {
+  "clase": "DoS-SYN_Flood",
+  "archivo": "CSV/CSV/DoS-SYN_Flood/DoS-SYN_Flood7.pcap.csv",
+  "bytes": 39878075
+ },
+ {
+  "clase": "DoS-TCP_Flood",
+  "archivo": "CSV/CSV/DoS-TCP_Flood/DoS-TCP_Flood10.pcap.csv",
+  "bytes": 15663327
+ },
+ {
+  "clase": "DoS-UDP_Flood",
+  "archivo": "CSV/CSV/DoS-UDP_Flood/DoS-UDP_Flood2.pcap.csv",
+  "bytes": 20474692
+ },
+ {
+  "clase": "MITM-ArpSpoofing",
+  "archivo": "CSV/CSV/MITM-ArpSpoofing/MITM-ArpSpoofing1.pcap.csv",
+  "bytes": 12312129
+ },
+ {
+  "clase": "Mirai-greeth_flood",
+  "archivo": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood.pcap.csv",
+  "bytes": 6743677
+ },
+ {
+  "clase": "Mirai-greip_flood",
+  "archivo": "CSV/CSV/Mirai-greip_flood/Mirai-greip_flood21.pcap.csv",
+  "bytes": 2422081
+ },
+ {
+  "clase": "Mirai-udpplain",
+  "archivo": "CSV/CSV/Mirai-udpplain/Mirai-udpplain24.pcap.csv",
+  "bytes": 2976645
+ },
+ {
+  "clase": "Recon-HostDiscovery",
+  "archivo": "CSV/CSV/Recon-HostDiscovery/Recon-HostDiscovery.pcap.csv",
+  "bytes": 26360058
+ },
+ {
+  "clase": "Recon-OSScan",
+  "archivo": "CSV/CSV/Recon-OSScan/Recon-OSScan.pcap.csv",
+  "bytes": 19880307
+ },
+ {
+  "clase": "Recon-PingSweep",
+  "archivo": "CSV/CSV/Recon-PingSweep/Recon-PingSweep.pcap.csv",
+  "bytes": 466700
+ },
+ {
+  "clase": "Recon-PortScan",
+  "archivo": "CSV/CSV/Recon-PortScan/Recon-PortScan.pcap.csv",
+  "bytes": 16412654
+ },
+ {
+  "clase": "SqlInjection",
+  "archivo": "CSV/CSV/SqlInjection/SqlInjection.pcap.csv",
+  "bytes": 1087316
+ },
+ {
+  "clase": "Uploading_Attack",
+  "archivo": "CSV/CSV/Uploading_Attack/Uploading_Attack.pcap.csv",
+  "bytes": 260216
+ },
+ {
+  "clase": "VulnerabilityScan",
+  "archivo": "CSV/CSV/VulnerabilityScan/VulnerabilityScan.pcap.csv",
+  "bytes": 77235466
+ },
+ {
+  "clase": "XSS",
+  "archivo": "CSV/CSV/XSS/XSS.pcap.csv",
+  "bytes": 796883
+ }
+]

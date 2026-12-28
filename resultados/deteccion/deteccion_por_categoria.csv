@@ -1,0 +1,8 @@
+categoria,n,detectados,tasa_deteccion
+Reconocimiento,755,454,0.6013245033112583
+Fuerza bruta,152,94,0.618421052631579
+Web,909,614,0.6754675467546755
+Suplantación,303,223,0.735973597359736
+DDoS,1824,1824,1.0
+DoS,604,604,1.0
+Mirai,453,453,1.0

@@ -1,0 +1,23 @@
+{
+ "variante": "treeshap",
+ "modo": "lote",
+ "rep": 8,
+ "n_alertas": 200,
+ "t_inicializacion_ms": 1893.5881999786943,
+ "valor_base": 0.02232482098042965,
+ "ram_base_mb": 148.79296875,
+ "ram_pico_mb": 216.55859375,
+ "ram_incremento_mb": 67.765625,
+ "ram_pico_comprometida_job_mb": 680.72265625,
+ "cpu_s": 0.421875,
+ "latencia_media_ms": 0.5797835002886131,
+ "latencia_mediana_ms": 0.5797835002886131,
+ "latencia_p95_ms": 0.5797835002886131,
+ "nucleos_logicos": [
+  0,
+  2,
+  4,
+  6
+ ],
+ "ram_limite_mb": 4096
+}

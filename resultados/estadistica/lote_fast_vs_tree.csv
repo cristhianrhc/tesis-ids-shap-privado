@@ -1,0 +1,2 @@
+comparacion,U,p_valor,mediana_fast,mediana_tree
+fasttreeshap_v2 < treeshap (modo lote),34.0,0.12066079650859002,0.3513127501355484,0.4495435001445003

@@ -1,0 +1,36 @@
+﻿objetivo,medida,comparacion,n,estimador,estimacion,ic95_inf,ic95_sup,unidad,prueba,estadistico,p_valor,tamano_efecto,valor_efecto,supuestos,lectura
+OE1,Latencia por alerta,kernelshap,200,mediana,697.872,696.008,701.568,ms,,,,,,,
+OE1,Latencia por alerta,treeshap,200,mediana,2.6615,2.63803,2.6811,ms,,,,,,,
+OE1,Latencia por alerta,fasttreeshap_v2,200,mediana,3.98985,3.97145,4.01907,ms,,,,,,,
+OE1,Latencia por alerta,global,200,,,,,,Friedman,400,1.38e-87,W de Kendall,1,"Mismas alertas en las tres variantes (medidas pareadas). Al menos un par con diferencias no normales (Shapiro-Wilk, menor p = 0.00028): prueba no paramétrica",
+OE1,Latencia por alerta,kernelshap - treeshap,200,mediana de la diferencia,695.25,693.236,698.9,ms,"Wilcoxon pareada, p de Holm",0,4.31e-34,correlación biserial de rangos,1,Asimetría de las diferencias = 0.31; signo igual en 100.0 % de alertas,kernelshap tiene el valor más alto
+OE1,Latencia por alerta,kernelshap - fasttreeshap_v2,200,mediana de la diferencia,693.975,692.062,697.546,ms,"Wilcoxon pareada, p de Holm",0,4.31e-34,correlación biserial de rangos,1,Asimetría de las diferencias = 0.31; signo igual en 100.0 % de alertas,kernelshap tiene el valor más alto
+OE1,Latencia por alerta,fasttreeshap_v2 - treeshap,200,mediana de la diferencia,1.34353,1.3092,1.36535,ms,"Wilcoxon pareada, p de Holm",0,4.31e-34,correlación biserial de rangos,1,Asimetría de las diferencias = -0.40; signo igual en 100.0 % de alertas,fasttreeshap_v2 tiene el valor más alto
+OE1,Latencia por alerta,kernelshap / treeshap,200,razón de medianas,262.21,260.165,264.84,veces,,,,,,,
+OE1,Latencia por alerta,kernelshap / fasttreeshap_v2,200,razón de medianas,174.912,173.612,176.023,veces,,,,,,,
+OE1,Latencia por alerta,fasttreeshap_v2 / treeshap,200,razón de medianas,1.4991,1.48592,1.5155,veces,,,,,,,
+OE1,Alertas bajo 500 ms,kernelshap,200,porcentaje,0,0,1.88453,%,"Wilcoxon de una muestra, unilateral (menor que 500 ms)",20100,1,,,Intervalo de Wilson,No cumple el umbral
+OE1,Alertas bajo 500 ms,treeshap,200,porcentaje,100,98.1155,100,%,"Wilcoxon de una muestra, unilateral (menor que 500 ms)",0,7.18e-35,,,Intervalo de Wilson,Cumple el umbral
+OE1,Alertas bajo 500 ms,fasttreeshap_v2,200,porcentaje,100,98.1155,100,%,"Wilcoxon de una muestra, unilateral (menor que 500 ms)",0,7.18e-35,,,Intervalo de Wilson,Cumple el umbral
+OE1,Latencia por lotes,fasttreeshap_v2 - treeshap,10,diferencia de medianas,-0.0982308,-0.361502,0.0243209,ms por alerta,Mann-Whitney bilateral,34,0.241,delta de Cliff,-0.32,10 corridas independientes por variante; Shapiro-Wilk p = 0.43 y 0.028. La tesis usa la versión unilateral: p = 0.121,Sin diferencia significativa
+OE2,Estabilidad entre repeticiones,kernelshap,200,media,0.975179,0.973856,0.976427,correlación de Spearman,,,,,,,
+OE2,Estabilidad entre repeticiones,treeshap,200,media,1,1,1,correlación de Spearman,,,,,,,
+OE2,Estabilidad entre repeticiones,fasttreeshap_v2,200,media,1,1,1,correlación de Spearman,,,,,,,
+OE2,Estabilidad entre repeticiones,global,200,,,,,,Friedman,400,1.38e-87,W de Kendall,1,"Mismas alertas en las tres variantes (medidas pareadas). Al menos un par con diferencias no normales (Shapiro-Wilk, menor p = 5.3e-12): prueba no paramétrica",
+OE2,Estabilidad entre repeticiones,kernelshap - treeshap,200,media de la diferencia,-0.0248208,-0.0261439,-0.023573,correlación de Spearman,"Wilcoxon pareada, p de Holm",0,2.87e-34,correlación biserial de rangos,-1,Asimetría de las diferencias = -1.76; signo igual en 100.0 % de alertas,treeshap tiene el valor más alto
+OE2,Estabilidad entre repeticiones,kernelshap - fasttreeshap_v2,200,media de la diferencia,-0.0248208,-0.0261439,-0.023573,correlación de Spearman,"Wilcoxon pareada, p de Holm",0,2.87e-34,correlación biserial de rangos,-1,Asimetría de las diferencias = -1.76; signo igual en 100.0 % de alertas,fasttreeshap_v2 tiene el valor más alto
+OE2,Estabilidad entre repeticiones,fasttreeshap_v2 - treeshap,200,media de la diferencia,0,0,0,correlación de Spearman,no aplica,,,,,Diferencia máxima 0.0e+00: redondeo numérico,Equivalentes
+OE2,Precisión descriptiva,kernelshap,200,media,3.7958,3.5541,4.03197,log-odds,,,,,,,
+OE2,Precisión descriptiva,treeshap,200,media,5.82979,5.5164,6.12527,log-odds,,,,,,,
+OE2,Precisión descriptiva,fasttreeshap_v2,200,media,5.82979,5.5164,6.12527,log-odds,,,,,,,
+OE2,Precisión descriptiva,global,200,,,,,,Friedman,376.36,1.88e-82,W de Kendall,0.9409,"Mismas alertas en las tres variantes (medidas pareadas). Diferencias compatibles con la normalidad (Shapiro-Wilk, menor p = 0.072); se usa la misma prueba no paramétrica, que también es válida, para que las medidas sean comparables",
+OE2,Precisión descriptiva,kernelshap - treeshap,200,media de la diferencia,-2.03399,-2.16793,-1.89849,log-odds,"Wilcoxon pareada, p de Holm",27,4.31e-34,correlación biserial de rangos,-0.997313,Asimetría de las diferencias = 0.23; signo igual en 98.5 % de alertas,treeshap tiene el valor más alto
+OE2,Precisión descriptiva,kernelshap - fasttreeshap_v2,200,media de la diferencia,-2.03399,-2.16793,-1.89849,log-odds,"Wilcoxon pareada, p de Holm",27,4.31e-34,correlación biserial de rangos,-0.997313,Asimetría de las diferencias = 0.23; signo igual en 98.5 % de alertas,fasttreeshap_v2 tiene el valor más alto
+OE2,Precisión descriptiva,fasttreeshap_v2 - treeshap,200,media de la diferencia,0,0,0,log-odds,no aplica,,,,,Diferencia máxima 0.0e+00: redondeo numérico,Equivalentes
+OE3,Incremento de RAM,kernelshap,10,media,138.417,137.909,138.926,MiB,,,,,,,
+OE3,Incremento de RAM,treeshap,10,media,68.8941,68.5139,69.2744,MiB,,,,,,,
+OE3,Incremento de RAM,fasttreeshap_v2,10,media,60.9312,60.4418,61.4207,MiB,,,,,,,
+OE3,Incremento de RAM,global,30,,,,,,ANOVA de un factor,43404.9,4.48e-48,eta cuadrado,0.999689,Corridas independientes. Shapiro-Wilk p >= 0.78; Levene p = 0.61: se cumplen,
+OE3,Incremento de RAM,kernelshap - treeshap,10,diferencia de medias,69.523,68.8057,70.2404,MiB,Tukey HSD,69.523,<1e-12,d de Cohen,110.793,Los mismos de ANOVA,kernelshap usa más memoria
+OE3,Incremento de RAM,kernelshap - fasttreeshap_v2,10,diferencia de medias,77.4859,76.7686,78.2033,MiB,Tukey HSD,77.4859,<1e-12,d de Cohen,111.083,Los mismos de ANOVA,kernelshap usa más memoria
+OE3,Incremento de RAM,fasttreeshap_v2 - treeshap,10,diferencia de medias,-7.96289,-8.68027,-7.24551,MiB,Tukey HSD,-7.96289,<1e-12,d de Cohen,-12.9965,Los mismos de ANOVA,treeshap usa más memoria

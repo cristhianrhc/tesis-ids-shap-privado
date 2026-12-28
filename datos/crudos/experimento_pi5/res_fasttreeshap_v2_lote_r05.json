@@ -1,0 +1,33 @@
+{
+ "variante": "fasttreeshap_v2",
+ "modo": "lote",
+ "rep": 5,
+ "n_alertas": 200,
+ "t_inicializacion_ms": 253.26367499928892,
+ "valor_base": 0.0,
+ "ram_base_mb": 153.234375,
+ "ram_pico_mb": 212.859375,
+ "ram_incremento_mb": 59.625,
+ "placa_inicio": {
+  "temp_c": 67.2,
+  "cpu_mhz": 2400.0,
+  "throttled": "0x0"
+ },
+ "placa_fin": {
+  "temp_c": 69.4,
+  "cpu_mhz": 2400.0,
+  "throttled": "0x0"
+ },
+ "cpu_s": 0.07999999999999985,
+ "latencia_media_ms": 0.09599223999884998,
+ "latencia_mediana_ms": 0.09599223999884998,
+ "latencia_p95_ms": 0.09599223999884998,
+ "equipo": "Raspberry Pi 5 Model B Rev 1.0",
+ "nucleos_logicos": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "ram_limite_mb": null
+}

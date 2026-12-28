@@ -1,0 +1,4 @@
+,group1,group2,meandiff,p-adj,lower,upper,reject
+0,fasttreeshap_v2,kernelshap,77.5965,0.0,77.2465,77.9465,True
+1,fasttreeshap_v2,treeshap,8.0828,0.0,7.7328,8.4328,True
+2,kernelshap,treeshap,-69.5137,0.0,-69.8636,-69.1637,True

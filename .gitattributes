@@ -1,0 +1,3 @@
+# Ningún archivo se convierte al clonar: los datos crudos deben quedar idénticos byte a byte (SHA-256).
+# Sin esto, git en Windows con core.autocrlf=true cambia LF por CRLF y la verificación de hashes falla.
+* -text

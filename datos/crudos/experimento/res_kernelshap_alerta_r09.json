@@ -1,0 +1,23 @@
+{
+ "variante": "kernelshap",
+ "modo": "alerta",
+ "rep": 9,
+ "n_alertas": 200,
+ "t_inicializacion_ms": 3097.402899991721,
+ "valor_base": 6.178989289131016,
+ "ram_base_mb": 147.04296875,
+ "ram_pico_mb": 286.8125,
+ "ram_incremento_mb": 139.76953125,
+ "ram_pico_comprometida_job_mb": 1132.3046875,
+ "cpu_s": 355.078125,
+ "latencia_media_ms": 712.0745035022264,
+ "latencia_mediana_ms": 699.325250054244,
+ "latencia_p95_ms": 832.0034949749241,
+ "nucleos_logicos": [
+  0,
+  2,
+  4,
+  6
+ ],
+ "ram_limite_mb": 4096
+}

@@ -1,0 +1,11 @@
+paso,inicio,segundos,estado,detalle
+B3 verificar SHA-256 de los datos crudos,2026-12-20T18:47:13,2.4,OK,"398 registrados, 0 con diferencias []"
+02 muestra estratificada,2026-12-20T18:47:16,39.2,OK,"Muestra: (10000, 41) {1: 5000, 0: 5000}"
+03 entrenar y validar XGBoost,2026-12-20T18:47:55,11.1,OK,"Final: {'exactitud': 0.8895, 'precision': 0.9275521405049396, 'sensibilidad': 0.845, 'f1': 0.8843537414965986, 'tfp': 0.066, 'tfn': 0.155, 'auc_roc': 0.9559894999999999, 'vp': 845, 'fp': 66, 'vn': 934, 'fn': 155}"
+03b detección por tipo de ataque,2026-12-20T18:48:06,9.8,OK,Mirai            453         453        1.000000
+04b repetir las 60 corridas,2026-12-20T18:48:16,1323.7,OK,lote rep=10 kernelshap        154.7s OK
+05 fidelidad,2026-12-20T19:10:19,63.1,OK,fasttreeshap_v2 listo
+06 estadística de la tesis,2026-12-20T19:11:22,7.2,OK,7                           Pico de RAM (MB)  ANOVA de un factor  182670.985499   1.684742e-56    0.999926
+B2 diccionario de datos,2026-12-20T19:11:30,28.7,OK,52 variables en C:\contenido\decimo\DECIMO\trabajo de investigación\borrador de tesis final\examen\prueba_limpia\resultados\examen\B2_diccionario_datos.csv
+"B5 preparación, análisis y sensibilidad",2026-12-20T19:11:58,55.7,OK,"Listo: 6000 mediciones, 35 filas de resultados, 8 análisis de sensibilidad"
+B6 figuras,2026-12-20T19:12:54,3.7,OK,Figuras en C:\contenido\decimo\DECIMO\trabajo de investigación\borrador de tesis final\examen\prueba_limpia\resultados\examen

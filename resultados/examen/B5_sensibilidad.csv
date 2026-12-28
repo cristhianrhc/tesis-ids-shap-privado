@@ -1,0 +1,9 @@
+﻿id,decision,unidad_analisis,n,mediana_kernelshap,mediana_treeshap,mediana_fasttreeshap_v2,dif_kernel_tree,dif_kernel_tree_ic95,dif_fast_tree,dif_fast_tree_ic95,p_global,solo_kernelshap_supera_500ms,treeshap_mas_rapido_que_fast_por_alerta,cambia_la_conclusion,exactitud_pct,exactitud_ic95,duplicados_en_muestra
+S0,"Análisis principal: todas las mediciones, mediana por alerta",alerta,200,697.872,2.6615,3.98985,695.25,[693.236; 698.900],1.34353,[1.309; 1.365],1.3839e-87,sí,sí,es la referencia,,,
+S1,Excluir las latencias atípicas (R5),alerta,200,696.683,2.6209,3.956,694.166,[690.766; 696.000],1.3411,[1.320; 1.364],1.3839e-87,sí,sí,no,,,
+S2,Usar la media en lugar de la mediana,alerta,200,704.489,2.99013,4.18688,701.484,[698.470; 704.794],1.20049,[1.064; 1.269],2.0578e-78,sí,sí,no,,,
+S3,Excluir la primera repetición,alerta,200,695.26,2.65145,3.9582,692.409,[688.948; 695.859],1.33485,[1.294; 1.361],1.3839e-87,sí,sí,no,,,
+S4,"Tomar la corrida como unidad, no la alerta",corrida,10,699.43,2.68408,4.06995,696.762,[677.322; 717.367],1.46347,[1.224; 1.544],4.53999e-05,sí,sí,no,,,
+S5,"Tratar los grupos como independientes: Kruskal-Wallis y Dunn, la prueba planificada en la tesis (H = 532.45; Dunn Fast v2 - TreeSHAP p = 2.6e-30)",alerta,200,697.872,2.6615,3.98985,695.25,[693.236; 698.900],1.34353,[1.309; 1.365],2.40344e-116,sí,sí,no,,,
+D0,"Detector, análisis principal: sin duplicados",registro,10000,,,,,,,,,,,es la referencia,88.66,[88.02; 89.27],1
+D1,Detector: conservar los duplicados (R2),registro,10000,,,,,,,,,,,no: diferencia de -0.01 puntos,88.65,[88.01; 89.26],9

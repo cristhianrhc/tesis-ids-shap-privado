@@ -1,0 +1,33 @@
+{
+ "variante": "kernelshap",
+ "modo": "lote",
+ "rep": 9,
+ "n_alertas": 200,
+ "t_inicializacion_ms": 1387.8639019994807,
+ "valor_base": 6.178989289131016,
+ "ram_base_mb": 153.25,
+ "ram_pico_mb": 292.453125,
+ "ram_incremento_mb": 139.203125,
+ "placa_inicio": {
+  "temp_c": 69.4,
+  "cpu_mhz": 2400.0,
+  "throttled": "0x0"
+ },
+ "placa_fin": {
+  "temp_c": 69.95,
+  "cpu_mhz": 2400.0,
+  "throttled": "0x0"
+ },
+ "cpu_s": 279.25,
+ "latencia_media_ms": 694.3457705050014,
+ "latencia_mediana_ms": 694.3457705050014,
+ "latencia_p95_ms": 694.3457705050014,
+ "equipo": "Raspberry Pi 5 Model B Rev 1.0",
+ "nucleos_logicos": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "ram_limite_mb": null
+}

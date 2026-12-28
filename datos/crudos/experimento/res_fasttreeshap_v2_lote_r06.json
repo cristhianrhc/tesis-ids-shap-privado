@@ -1,0 +1,23 @@
+{
+ "variante": "fasttreeshap_v2",
+ "modo": "lote",
+ "rep": 6,
+ "n_alertas": 200,
+ "t_inicializacion_ms": 1537.366300006397,
+ "valor_base": 0.0,
+ "ram_base_mb": 148.70703125,
+ "ram_pico_mb": 208.71875,
+ "ram_incremento_mb": 60.01171875,
+ "ram_pico_comprometida_job_mb": 673.5859375,
+ "cpu_s": 0.078125,
+ "latencia_media_ms": 0.3783195000141859,
+ "latencia_mediana_ms": 0.3783195000141859,
+ "latencia_p95_ms": 0.3783195000141859,
+ "nucleos_logicos": [
+  0,
+  2,
+  4,
+  6
+ ],
+ "ram_limite_mb": 4096
+}
