@@ -1,0 +1,9 @@
+### EJECUCION LIMPIA 2026-12-20 18:07:22 commit f366aefd597d1d876a9d4d2828b977bb5a32591d
+Python 3.12.13
+[2026-12-20T18:07:22] 01 descargar CICIoT2023 ...
+    OK en 59.4 s: OK 37 archivos
+[2026-12-20T18:08:22] B3 verificar SHA-256 de los datos crudos ...
+    ERROR en 8.5 s: 
+
+Falló el paso B3 verificar SHA-256 de los datos crudos
+codigo=1 FIN 2026-12-20 18:08:30

@@ -1,0 +1,21 @@
+### INTENTO 2 2026-12-20 18:02:16
+usage: conda [-h] [-v] [--no-plugins] [-V] COMMAND ...
+conda: error: unrecognized arguments: --override-channels
+codigo=2 FIN 2026-12-20 18:02:19
+--- se repite sin --override-channels (env create no lo admite; el canal ya está fijado en el archivo) 2026-12-20 18:02:24
+3 channel Terms of Service accepted
+Channels:
+ - conda-forge
+ - defaults
+Platform: win-64
+Collecting package metadata (repodata.json): ...working... done
+Solving environment: ...working... done
+Preparing transaction: ...working... done
+Verifying transaction: ...working... done
+Executing transaction: ...working... done
+WARNING conda.conda_pypi.main:notify_externally_managed_future(156): 
+  Did you know? You can install many PyPI packages with conda
+  using the conda-pypi beta. Get started:
+    https://docs.conda.io/projects/conda/en/stable/new-features.html
+
+codigo=0 FIN 2026-12-20 18:06:34

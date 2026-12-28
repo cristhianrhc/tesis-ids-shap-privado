@@ -1,0 +1,11 @@
+﻿paso,fecha,tabla,regla,criterio,registros_evaluados,marcados,excluidos,diagnostico,accion
+1,2026-12-20T15:08:23,CICIoT2023,lectura,37 CSV de solo lectura,3473372,0,0,,Se leen todos los registros
+2,2026-12-20T15:08:23,CICIoT2023,R1,algún valor inf o NaN,3473372,118,118,Rate = inf cuando el tiempo entre paquetes es 0; en 105 de esas filas Std y Variance están vacías por haber un solo paquete,"Marcado; no entra en la muestra. Faltante condicionado a otra variable (ventanas mínimas); es el 0,003 % y no se imputa"
+3,2026-12-20T15:08:23,CICIoT2023,R2,fila idéntica a otra anterior de su clase,3473372,479381,479381,Ataques automáticos que generan ventanas iguales,"Marcado; no entra en la muestra, para que no se repita entre entrenamiento y prueba"
+4,2026-12-20T15:08:23,CICIoT2023,R3,"negativos, proporciones > 1, TTL > 255 o Min > Max",3473372,0,0,Sin casos,Ninguna
+5,2026-12-20T15:08:23,CICIoT2023,R4,Number menor que la ventana de su clase,3473372,3039,0,Último tramo de cada captura,Marcado y conservado: es tráfico real
+6,2026-12-20T15:08:23,Latencias,orden tidy,"una fila por variante, repetición y alerta",6000,0,0,,Se unen 30 archivos y se añade el tipo de ataque
+7,2026-12-20T15:08:23,Latencias,R1,no finita o menor o igual que 0,6000,0,0,Sin casos,Ninguna
+8,2026-12-20T15:08:23,Latencias,R5,"1,5 veces el rango intercuartílico de su variante",6000,402,0,Demoras del sistema operativo o cambios de frecuencia del procesador (kernelshap: 41; treeshap: 219; fasttreeshap_v2: 142),Marcado y conservado; se prueba sin ellas en la sensibilidad
+9,2026-12-20T15:08:23,Corridas,orden tidy,una fila por corrida,60,0,0,,Se unen 60 archivos JSON
+10,2026-12-20T15:08:37,CICIoT2023,muestreo,"estratificado por tipo de ataque, semilla 42 (02_preparar_muestra.py)",2993873,0,0,,"5 000 benignos y 5 000 de ataque; lo no elegido no se borra, sigue en datos/crudos"

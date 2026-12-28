@@ -1,0 +1,33 @@
+### INTENTO 1 2026-12-20 17:59:34
+  using the conda-pypi beta. Get started:
+    https://docs.conda.io/projects/conda/en/stable/new-features.html
+
+Python 3.12.16
+--- pip install -r requirements.txt
+  copying fasttreeshap\utils\_masked_model.py -> build\lib.win-amd64-cpython-312\fasttreeshap\utils
+  copying fasttreeshap\utils\_show_progress.py -> build\lib.win-amd64-cpython-312\fasttreeshap\utils
+  copying fasttreeshap\utils\__init__.py -> build\lib.win-amd64-cpython-312\fasttreeshap\utils
+  creating build\lib.win-amd64-cpython-312\fasttreeshap\models
+  copying fasttreeshap\models\_model.py -> build\lib.win-amd64-cpython-312\fasttreeshap\models
+  copying fasttreeshap\models\__init__.py -> build\lib.win-amd64-cpython-312\fasttreeshap\models
+  creating build\lib.win-amd64-cpython-312\fasttreeshap\plots\resources
+  copying fasttreeshap\plots\resources\bundle.js -> build\lib.win-amd64-cpython-312\fasttreeshap\plots\resources
+  copying fasttreeshap\plots\resources\logoSmallGray.png -> build\lib.win-amd64-cpython-312\fasttreeshap\plots\resources
+  creating build\lib.win-amd64-cpython-312\fasttreeshap\cext
+  copying fasttreeshap\cext\tree_shap.h -> build\lib.win-amd64-cpython-312\fasttreeshap\cext
+  running build_ext
+  numpy.get_include() C:\Users\crish\AppData\Local\Temp\pip-build-env-caijn0fs\overlay\Lib\site-packages\numpy\core\include
+  building 'fasttreeshap._cext' extension
+  error: Microsoft Visual C++ 14.0 or greater is required. Get it with "Microsoft C++ Build Tools": https://visualstudio.microsoft.com/visual-cpp-build-tools/
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+  ERROR: Failed building wheel for fasttreeshap
+Failed to build fasttreeshap
+error: failed-wheel-build-for-install
+
+Failed to build installable wheels for some pyproject.toml based projects
+
+fasttreeshap
+codigo=0
+FIN 2026-12-20 18:01:54

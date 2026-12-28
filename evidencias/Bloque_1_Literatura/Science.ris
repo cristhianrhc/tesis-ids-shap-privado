@@ -1,0 +1,560 @@
+TY  - JOUR
+T1  - Enhancing Internet of Things Intrusion Detection Using Artificial Intelligence
+AU  - Bar, Shachar
+AU  - Prasad, P. W. C.
+AU  - Sayeed, Md Shohel
+JO  - Computers, Materials and Continua
+VL  - 81
+IS  - 1
+SP  - 1
+EP  - 23
+PY  - 2024
+DA  - 2024/10/15/
+SN  - 1546-2218
+DO  - https://doi.org/10.32604/cmc.2024.053861
+UR  - https://www.sciencedirect.com/science/article/pii/S1546221824006866
+KW  - Anomaly detection
+KW  - artificial intelligence
+KW  - cyber security
+KW  - data privacy
+KW  - deep learning
+KW  - federated learning
+KW  - industrial internet of things
+KW  - internet of things
+KW  - intrusion detection system
+KW  - machine learning
+AB  - Escalating cyber security threats and the increased use of Internet of Things (IoT) devices require utilisation of the latest technologies available to supply adequate protection. The aim of Intrusion Detection Systems (IDS) is to prevent malicious attacks that corrupt operations and interrupt data flow, which might have significant impact on critical industries and infrastructure. This research examines existing IDS, based on Artificial Intelligence (AI) for IoT devices, methods, and techniques. The contribution of this study consists of identification of the most effective IDS systems in terms of accuracy, precision, recall and F1-score; this research also considers training time. Results demonstrate that Graph Neural Networks (GNN) have several benefits over other traditional AI frameworks through their ability to achieve in excess of 99% accuracy in a relatively short training time, while also capable of learning from network traffic the inherent characteristics of different cyber-attacks. These findings identify the GNN (a Deep Learning AI method) as the most efficient IDS system. The novelty of this research lies also in the linking between high yielding AI-based IDS algorithms and the AI-based learning approach for data privacy protection. This research recommends Federated Learning (FL) as the AI training model, which increases data privacy protection and reduces network data flow, resulting in a more secure and efficient IDS solution.
+ER  - 
+
+TY  - JOUR
+T1  - Explainable intrusion detection for the internet of things: a systematic literature review
+AU  - Souto, Alexsandra Macedo
+AU  - Sobrinho, Alvaro
+AU  - Chaves e Silva, Lenardo
+AU  - Dias da Silva, Leandro
+AU  - Ceccarelli, Andrea
+AU  - Perkusich, Angelo
+JO  - Internet of Things
+VL  - 40
+SP  - 102107
+PY  - 2026
+DA  - 2026/11/01/
+SN  - 2542-6605
+DO  - https://doi.org/10.1016/j.iot.2026.102107
+UR  - https://www.sciencedirect.com/science/article/pii/S2542660526002374
+KW  - Intrusion detection systems
+KW  - Artificial intelligence
+KW  - Machine learning
+KW  - Explainability
+KW  - IoT networks
+AB  - The expansion of the Internet of Things (IoT) has driven the adoption of Artificial Intelligence (AI)-based Intrusion Detection Systems (IDS) to address increasingly sophisticated cyber threats. However, the use of complex machine learning and Deep Learning (DL) models raises concerns regarding transparency, interpretability, and trustworthiness. Explainable AI (XAI) has emerged as a key approach to enhance the interpretability of IDS decisions and to meet emerging regulatory requirements, which emphasize transparency and the right to explanation. We present a systematic literature review of XAI applied to IDS in IoT, following established guidelines and analyzing 71 primary studies published between 2016 and 2026. We provide a functional perspective of explainability in IDS, framing it as an operational component across detection, forensic analysis, and system calibration and validation. The results indicate a predominance of model-agnostic methods, often combined with DL and ensemble models, with most studies reporting high accuracy. Such results should be interpreted with caution, as accuracy may be misleading in IoT scenarios due to intrinsic class imbalance and the use of non-representative datasets. Despite recent advances, significant challenges remain, including limited real-world validation, lack of standardized evaluation metrics, low reproducibility, and insufficient quantification of computational overhead in resource-constrained environments. These findings highlight the need for lightweight XAI methods and evaluation protocols that better reflect real-world IoT constraints.
+ER  - 
+
+TY  - JOUR
+T1  - Intelligent Time Series Analysis for Intrusion Detection in the Internet of Things: A Generative-Adversarial-Network-Enhanced Convolutional-Neural-Network–Long-Short-Term-Memory Framework Using Signal Features
+AU  - Sharma, Himanshu
+AU  - Kumar, Prabhat
+AU  - Sharma, Kavita
+JO  - Intelligent Computing
+VL  - 4
+PY  - 2025
+DA  - 2025/01/01/
+SN  - 2771-5892
+DO  - https://doi.org/10.34133/icomputing.0127
+UR  - https://www.sciencedirect.com/science/article/pii/S2771589225000104
+AB  - From smart cities to healthcare, the internet of things (IoT) has transformed numerous industries. However, this expansion has raised security concerns, particularly cyberattacks. Traditional IoT intrusion detection systems (IDSs) have high false-positive rates and low detection accuracy due to IoT devices and traffic patterns. To overcome these challenges, this research proposes an intelligent-computing-based time series IDS that utilizes sophisticated data augmentation, signal transformation, and deep learning methods. The system begins by augmenting minority-class samples using conditional generative adversarial networks to handle class imbalance. The augmented dataset is then transformed into signal representations based on mel frequency cepstral coefficients, allowing the model to capture both the frequency and temporal characteristics of network traffic. Finally, a hybrid convolutional-neural-network–long-short-term-memory (CNN–LSTM) architecture is trained to identify anomalous behaviors with enhanced accuracy and lower false-positive rates. The proposed model utilizes the Canadian Institute for Cybersecurity CICIoT2023 dataset, which is widely used for network security experiments. The results show that the proposed method outperforms conventional deep learning models in terms of accuracy, precision, and false-positive rate. Specifically, the proposed system improves accuracy by 5% to 10% across different attack types while reducing false-positive rates considerably. The research presents a detailed exploration of the advantages of signal transformation and explains how the CNN and LSTM models complement each other in detecting anomalies. This framework addresses the pressing need for intelligent time series analysis in cybersecurity through the introduction of a scalable and interpretable IDS solution specifically designed for IoT environments.
+Image 
+ER  - 
+
+TY  - JOUR
+T1  - Enhancing AI transparency in IoT intrusion detection using explainable AI techniques
+AU  - Wang, Yifan
+AU  - Azad, Muhammad Ajmal
+AU  - Zafar, Maham
+AU  - Gul, Ammara
+JO  - Internet of Things
+VL  - 33
+SP  - 101714
+PY  - 2025
+DA  - 2025/09/01/
+SN  - 2542-6605
+DO  - https://doi.org/10.1016/j.iot.2025.101714
+UR  - https://www.sciencedirect.com/science/article/pii/S2542660525002288
+KW  - Interpretable artificial intelligence
+KW  - Intrusion detection system
+KW  - Internet of Things
+KW  - Machine learning
+KW  - Cyber security
+KW  - Explainable AI
+AB  - Internet of Things (IoT) networks continue to grow and have been integrated into critical applications such as healthcare, industrial control, and national infrastructure. The interconnected nature and resource-constrained devices can create numerous entry points for malicious actors who can bring about data breaches, unauthorised access, service disruptions, and even compromise critical infrastructure. Ensuring the security of these networks is essential to maintain the integrity and availability of services that could have serious social, economic, or operational consequences. Automated Intrusion Detection Systems (IDSs) have been widely used to identify threats with high accuracy and reduced detection time. However, the complexity of machine learning and deep learning models poses a serious challenge to the transparency and interpretability of the produced detection results. The lack of explainability in AI-driven IDS undermines user confidence and limits their practical deployment, especially among non-expert stakeholders. To address these challenges, this paper investigates the use of Explainable AI (XAI) techniques to enhance the interpretability of AI-based IDSs within IoT ecosystems. Specifically, it applies SHapley Additive exPlanations (SHAP) and Local Interpretable Model-Agnostic Explanations (LIME) to different Machine learning models. The models’ performance is evaluated using standard metrics such as accuracy, precision, and recall. The results show that incorporating XAI techniques significantly improves the transparency of IDS results, allowing users to understand and trust the reasoning behind AI decisions. This enhanced interpretability not only supports more informed cybersecurity practices but also makes AI systems more accessible to non-specialist users.
+ER  - 
+
+TY  - JOUR
+T1  - XAI-Enhanced adversarial resilient deep learning framework for transparent and secure edge deployment in consumer Internet of Things/Industrial Internet of Things environments
+AU  - Saheed, Yakub Kayode
+AU  - Chukwuere, Joshua Ebere
+JO  - Computers and Electrical Engineering
+VL  - 133
+SP  - 111080
+PY  - 2026
+DA  - 2026/05/01/
+SN  - 0045-7906
+DO  - https://doi.org/10.1016/j.compeleceng.2026.111080
+UR  - https://www.sciencedirect.com/science/article/pii/S0045790626001527
+KW  - Adversarial machine learning
+KW  - Edge intelligence
+KW  - IoT
+KW  - Conditional generative adversarial network
+KW  - Trustworthy AI
+KW  - Multi-head self attention
+KW  - Bidirectional gated recurrent unit
+AB  - As the proliferation of Consumer Internet of Things (CIoT) and Industrial IoT (IIoT) devices intensifies, ensuring secure and interpretable edge deployment of Intrusion Detection Systems (IDS) has become a critical challenge. The rapid expansion of CIoT/IIoT networks at the edge has introduced complex cyber-attack surfaces, posing significant challenges to conventional machine learning and deep learning-based IDS. These challenges include adversarial vulnerabilities where attackers deliberately inject malicious samples to mislead security predictions, class imbalance, and opaque black-box decision processes. Motivated by these challenges, this research proposes a novel unified eXplainable Artificial Intelligence (XAI) enhanced adversarial resilient deep learning framework for transparent, robust, and resource-efficient edge deployment in CIoT/IIoT environments. Unlike existing methods that rely on oversampling techniques such as SMOTE, our approach leverages Conditional Generative Adversarial Networks (CGANs) to synthetically balance highly imbalanced intrusion classes without relying on oversampling heuristics. We further design an LSTM-based denoising autoencoder to perform nonlinear dimensionality reduction, significantly improving noise robustness and edge deployability. In order to strengthen adversarial resilience, we introduce a defense strategy via Automatic Projected Gradient Descent (Auto-PGD), Square Attack, Carlini-Wagner (CW), and DeepFool during training to enhance robustness against both white-box and black-box perturbations. We built a hybrid Multi-Head Self-Attention (MHSA) and Bidirectional Gated Recurrent Units (BiGRU) for rich sequential learning and contextual sensitivity. Beyond performance, the model integrates Shapley Additive explanations (SHAP) to deliver both global and local post-hoc feature attributions, enhancing interpretability and trust. We evaluated our framework on two recent representative datasets Edge-IIoTset (IIoT-specific) and CIC-IoT2023 (general IoT) and demonstrated detection accuracies exceeding 99% on both clean and adversarial samples, with a minimal memory overhead of less than 140 MB and real-time inference latency of 32.1 ms per sample on the Raspberry Pi 4 and Jetson Nano. SHAP visualizations validate the framework’s decision rationale, highlighting protocol-aware and behaviorally critical features as dominant predictors, supporting forensic analysis across diverse attack types. Compared against state-of-the-art adversarial and non-adversarial models, our framework achieves superior performance in adversarial robustness, interpretability, and edge efficiency, without sacrificing detection precision. This research presents a deployable, auditable, and secure IDS solution aligned with standards such as CCPA, GDPR, NISTIR 8259, and HIPAA, advancing the frontier of intelligent edge security in CIoT/IIoT ecosystems.
+ER  - 
+
+TY  - JOUR
+T1  - FICNet: A Deep Learning Framework for Intrusion Detection in Agricultural Internet of Things
+AU  - Juboraj, Md. Fahmid-Ul-Alam
+AU  - Farid, Fahmid Al
+AU  - Zabin, Mahe
+AU  - Uddin, Jia
+AU  - Hossain, Muhammad Iqbal
+AU  - Mansor, Sarina
+JO  - CMES - Computer Modeling in Engineering and Sciences
+VL  - 148
+IS  - 1
+PY  - 2026
+DA  - 2026/01/01/
+SN  - 1526-1492
+DO  - https://doi.org/10.32604/cmes.2026.081254
+UR  - https://www.sciencedirect.com/science/article/pii/S1526149226003309
+KW  - Agricultural IoT
+KW  - intrusion detection
+KW  - deep learning
+KW  - attention mechanisms
+KW  - FICNet
+KW  - cybersecurity
+KW  - smart farming
+AB  - The integration of Internet of Things (IoT) technologies in agriculture enables precision farming but introduces significant cybersecurity vulnerabilities. This paper presents FICNet (Feature Integrated Convolutional Network), a lightweight deep learning architecture for intrusion detection in agricultural IoT environments. Evaluated on the Farm-Flow AG-IoT security dataset, FICNet achieves 100% binary classification accuracy and 81.25% multiclass accuracy (macro F1: 80.43%, precision: 91.26%, ROC-AUC: 96.78%) across 8 traffic categories. A multi-dimensional component analysis confirms the contribution of each architectural component: multi-scale convolutions provide 5.3% noise robustness advantage, squeeze-and-excitation attention controls per-class detection trade-offs, and the full architecture achieves 8% data efficiency advantage over traditional baselines. Interpretability analysis via Integrated Gradients identifies header size, byte counts, and directional ratios as primary discriminative features. Comparative evaluation against 15 baselines including Transformer and GNN architectures validates FICNet’s effectiveness with only 147,092 parameters (1.81 MB), demonstrating suitability for resource-constrained agricultural IoT deployments.
+ER  - 
+
+TY  - JOUR
+T1  - Fractional groupers brown-bear optimization based spiking channel attention-based convolutional recurrent neural network for intrusion detection in heterogeneous federated IoT networks
+AU  - Jacob, Sneha Leela
+AU  - Parveen Sultana, H.
+JO  - Array
+VL  - 30
+SP  - 101005
+PY  - 2026
+DA  - 2026/07/01/
+SN  - 2590-0056
+DO  - https://doi.org/10.1016/j.array.2026.101005
+UR  - https://www.sciencedirect.com/science/article/pii/S2590005626003280
+KW  - Internet of things
+KW  - Intrusion detection
+KW  - Federated learning
+KW  - FGBO_SCACRN-Net
+KW  - Explainable artificial intelligence
+KW  - IoT security
+AB  - In Internet of Things (IoT) networks, detecting intrusions is vital to safeguard interconnected devices from unauthorized access. Poor scalability and privacy concerns when aggregating sensitive information centrally are the issues faced by preceding approaches. Therefore, integrating Federated Learning (FL) is essential, as it enables collaborative model training across distributed IoT nodes without sharing raw data. In this work, the proposed Fractional Groupers Brown-Bear Optimization-based Spiking Channel Attention-based Convolutional Recurrent Neural Network (FGBO_SCACRN-Net) is developed for intrusion detection in heterogeneous IoT environments comprising resource-constrained devices and resource-rich nodes. Within the FL framework, each IoT node trains a local model using its own data and transmits only updated parameters to the central server. For practical deployment, computationally intensive training tasks are primarily executed on gateway or edge nodes, while low-power sensing devices focus on data collection and communication with nearby aggregators. In the training model, intrusion detection is done by SCACRN-Net, which is tuned by Fractional Groupers Brown-Bear Optimization (FGBO). The FGBO is designed by integrating the Fractional Concept (FC) and Groupers Brown-Bear Optimization Algorithm (GBOA). Here, GBOA combines Groupers Moray Eels Optimization (GMEO) and Brown-Bear Optimization Algorithm (BOA). The SCACRN-Net integrates Spiking Neural Network (SPSNet) and Channel Attention-based Convolutional Recurrent Neural Network (CACRN-Net). Finally, an Explainable Artificial Intelligence (XAI) method, like Shapley Additive Explanations (SHAP), is applied to trained models. Moreover, local updation is done at the server using the weighted average method. The efficacy of FGBO_SCACRN-Net is examined by metrics, like accuracy, sensitivity and specificity that attained superior values of 95.78%, 96.21% and 96.00%.
+ER  - 
+
+TY  - JOUR
+T1  - Cross-network transferability of AI-based network intrusion detection systems in heterogeneous Internet of Things environments
+AU  - Cerasuolo, Francesco
+AU  - Bovenzi, Giampaolo
+AU  - Pescapè, Antonio
+JO  - Computer Networks
+VL  - 286
+SP  - 112434
+PY  - 2026
+DA  - 2026/08/01/
+SN  - 1389-1286
+DO  - https://doi.org/10.1016/j.comnet.2026.112434
+UR  - https://www.sciencedirect.com/science/article/pii/S1389128626004469
+KW  - Network intrusion detection system
+KW  - Cross-network transferability
+KW  - Internet of Things
+KW  - Domain shift
+KW  - Explainable AI
+KW  - Early detection
+AB  - The rapid expansion of Internet of Things (IoT) ecosystems has amplified the demand for robust cybersecurity solutions, with Artificial Intelligence (AI)-based Network Intrusion Detection System (NIDS) emerging as a promising component of modern defense strategies. Despite their strong performance when trained and evaluated on traffic collected within the same IoT environment, a critical open question remains: can these systems transfer effectively when deployed in different IoT networks? In this work, we present a comprehensive experimental study evaluating the cross-network transferability of AI-based NIDS built using Machine Learning (ML) and Deep Learning (DL), including attention-based architectures. Our analysis spans eight heterogeneous IoT network environments, represented by publicly available datasets. Specifically, we (i) assess attack-level transferability across networks, (ii) quantify the impact of feature informativeness on cross-network performance, (iii) leverage eXplainable Artificial Intelligence (XAI) to interpret decisions in cross-network scenarios, (iv) investigate design principles for universal NIDS, and (v) evaluate edge-device deployment feasibility. Our findings provide systematic insight into the limits of AI-driven NIDS. Notably, cross-network transferability is highly variable and strongly influenced by attack semantics and dataset characteristics: volumetric attacks transfer effectively, whereas others remain dataset-dependent. Transferability benefits from generalizable feature design and multi-domain training, yet universal robustness remains challenging. Finally, while edge deployment is feasible from a memory perspective, Convolutional Neural Network (CNN) architectures offer substantially lower inference latency than Transformers on resource-constrained devices.
+ER  - 
+
+TY  - JOUR
+T1  - Industrial internet of things fortify: multi-domain feature learning framework with deepdetectnet++ for improved intrusion detection
+AU  - Singh, Kuldeep
+JO  - Computers & Security
+VL  - 156
+SP  - 104506
+PY  - 2025
+DA  - 2025/09/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2025.104506
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404825001956
+KW  - Industrial Internet Of Things
+KW  - Deep learning, Hybrid optimization
+KW  - Intrusion detection system
+KW  - Ensemble learning
+KW  - Security
+AB  - ABSTRACT
+The Internet of Things (IoT) connects more devices that have low user intervention requirements and can converse with each other. Intelligent Transportation (IoT) is a fast-growing field in computer science, but it's also vulnerable to various types of assaults due to the increasingly dangerous nature of the Internet. To secure IoT networks, the DeepDetectNet++ framework is proposed to identify and detect intrusions in IIoT systems and strengthen the IIoT system's security. The need for this research is informed by the fact that Intelligent Transportation IoT systems are becoming more exposed to complex cyberattacks that endanger the core functions of the systems. The goal is to design and implement a new generation intrusion detection system, DeepDetectNet++, that combines hybrid optimization and improved deep learning algorithms to increase the accuracy, sensitivity, and effectiveness of IIoT attack identification and categorization. Two IIoT datasets are used and they are preprocessed using outliers detection and missing values handling techniques. Moreover, the feature extraction phase extracts temporal features, flow-based features, and frequency domain features. A hybrid optimization strategy such as the Hybrid Pelican and Dragonfly Optimization (HPDF) technique is employed in the feature selection to identify the most discriminative features. Finally, a DeepDetectNet++ model is proposed to improve SKA-ResNet's model and Spatiotemporal Self-Attention (STSA)-Based LSTNet component to enhance the detection and classification performance of the developed model. The experimental results of the designed technique are validated with existing models and the developed model gained an accuracy of 98.3%, sensitivity of 97.75%, and F-measure of 98.3%. The developed model detects and classifies IIoT attacks accurately and with high efficiency.
+ER  - 
+
+TY  - JOUR
+T1  - Intelligent control and monitoring in smart metering systems: a systematic review of artificial intelligence, internet of things, and optimization techniques
+AU  - Ajeigbe, Olusayo Adekunle
+AU  - Jordaan, Jacobus Andries
+JO  - Next Research
+VL  - 13
+SP  - 102510
+PY  - 2026
+DA  - 2026/11/01/
+SN  - 3050-4759
+DO  - https://doi.org/10.1016/j.nexres.2026.102510
+UR  - https://www.sciencedirect.com/science/article/pii/S3050475926011991
+KW  - Smart metering system
+KW  - Artificial intelligence
+KW  - Internet of things
+KW  - Optimization algorithms
+AB  - The rapid growth of smart grid technologies has spurred the use of intelligent metering systems (IMS) for energy monitoring, demand-side management, efficient energy management, and power grid reliability. This paper provides a thorough review of intelligent control and monitoring strategies for smart metering systems with a focus on the latest developments, applications, limitations, and future trends in this domain. The design of IMS is discussed in detail, along with the role of Artificial Intelligence (AI), IoT, Edge Computing, and Cloud Computing in data acquisition, predictive analytics, autonomous decision making, and secure energy management. The comparative evaluation of different machine learning, deep learning, statistical, probabilistic, and optimization methods is presented to provide a solution for energy load forecasting, electricity theft detection, fault detection, demand response management, predictive maintenance, and distributed energy resources management. Special emphasis is placed on advanced technology innovations reported between 2023 and 2026, namely Transformer model, Graph Neural Network (GNN), Federated Learning (FL), Explainable Artificial Intelligence (XAI), Digital Twin, and Edge Intelligence. The major challenges noted in the literature review include lack of real-world data sets, limitations in terms of interoperability, cyber security threats, reliability of communication, scalability, and industrial deployment issues. The results show that integration of AI–IoT–Edge–Cloud systems could greatly increase the capabilities of the system in terms of its intelligence, adaptability, security, and efficiency. Further research should focus on hybrid approaches, which involve the usage of Edge Intelligence, FL, XAI, Digital Twins, security based on the technology of blockchains, and multi-objective optimization.
+ER  - 
+
+TY  - JOUR
+T1  - NEXUS-IDS: From structural to semantic explainability in flow-node graph neural networks for IoT intrusion detection
+AU  - Driss, Maha
+AU  - Ben Atitallah, Safa
+AU  - Ammar, Adel
+AU  - Boulila, Wadii
+JO  - Internet of Things
+VL  - 39
+SP  - 102010
+PY  - 2026
+DA  - 2026/09/01/
+SN  - 2542-6605
+DO  - https://doi.org/10.1016/j.iot.2026.102010
+UR  - https://www.sciencedirect.com/science/article/pii/S254266052600140X
+KW  - Internet of things (IoT) security
+KW  - Intrusion detection system (IDS)
+KW  - Large language models (LLM)
+KW  - Explainable AI (XAI)
+KW  - Cybersecurity
+AB  - The exponential growth of the Internet of Things (IoT) ecosystem demands accurate and explainable intrusion detection systems (IDS). This study introduces NEXUS-IDS, a framework for trustworthy IoT security analytics that integrates graph-based deep learning, Explainable AI (XAI), and Large Language Models (LLMs). Central to the framework is a Flow-Node Graph Neural Network (IDS-FN-GNN), which models network flows as nodes and communication relationships as edges to capture relational attack patterns. To enhance transparency, a dual-layer explainability mechanism is proposed that combines GraphLIME-based structural feature attributions with LLM-driven semantic explanations. This approach translates the model outputs into analyst-readable threat narratives supported by entropy-aware uncertainty calibration. Experiments on the Edge-IIoTSet and IoTID20 datasets yielded detection accuracies of 94.30% and 97.42%, respectively. At the default threshold, τ=0.3, entropy-based filtering forwards 19.33% of total incoming flows on the Edge-IIoTSet and 32.08% on IoTID20 directly to the semantic layer. Within this forwarded subset, the semantic cache resolves the majority of requests, yielding cache hit rates of 14.33% and 27.29% of the total incoming flows, respectively, thereby successfully reducing fresh LLM invocations to a minimal 5.00% and 4.78%. An automated LLM-as-a-judge assessment and a structured human expert evaluation across four architectures (82M–70B parameters) demonstrated high alignment. Human evaluation of a random sample verified that the foundation models achieved mean expert quality scores of up to 4.2/5.0. However, expert-flagged hallucination rates varied widely (0%–77%), indicating that perceived quality and factual reliability require independent assessment. Consequently, the LLM-driven semantic layer is positioned as an assistive research prototype. While the underlying detection and structural attributions remain robust, operationalizing these semantic explanations currently necessitates Human-in-the-Loop (HITL) oversight to ensure appropriate trust calibration.
+ER  - 
+
+TY  - JOUR
+T1  - AMSE-DL: Stacking ensemble with SHAP explainability for intrusion detection in IIoT networks
+AU  - Hussain, Nasir
+AU  - Ali, Bakht Sher
+AU  - Li, Shuaiyong
+AU  - Wushishi, Usman J.
+AU  - Hussain, Altaf
+JO  - Computer Networks
+VL  - 289
+SP  - 112669
+PY  - 2026
+DA  - 2026/10/01/
+SN  - 1389-1286
+DO  - https://doi.org/10.1016/j.comnet.2026.112669
+UR  - https://www.sciencedirect.com/science/article/pii/S138912862600681X
+KW  - Intrusion detection
+KW  - Industrial Internet of Things
+KW  - Deep learning
+KW  - Ensemble learning
+KW  - Stacking
+KW  - Explainable AI
+KW  - SHAP
+KW  - Class imbalance
+KW  - Cybersecurity
+AB  - The Industrial Internet of Things (IIoT) has transformed critical infrastructure but simultaneously expanded the attack surface vulnerable to sophisticated cyber threats. The challenges of intrusion detection in IIoT environments are tough severe class imbalance, the difficulty of handling multi-class attacks, and the opacity of deep learning models. In this work, we present AMSE-DL, a stacking ensemble framework with SHAP-based explainability designed specifically for IIoT networks. Our approach follows a three-stage stacking pipeline that combines four heterogeneous classifiers Enhanced DNN, CNN-BiLSTM, Random Forest, and AdaBoost with a Random Forest meta-learner trained on validation set meta-features. The key idea is simple: leverage the diversity of different classifiers to learn dataset-specific combinations adaptively, without relying on manual weight tuning. We tested our framework across four well-known IIoT datasets, and the performance is solid 99.43% macro-F1 on X-IIoTID, 99.65% on HAI, 92.53% on Edge-IIoT, and 91.71% on CIC-IIoT 2025. Statistical tests confirm that these improvements are meaningful, with large effect sizes against DNN (d = 2.11) and CNN-BiLSTM (d = 1.46). The stacking ensemble also ranked first on average (1.75) in the Friedman test (p = 0.013), reinforcing its robustness across different datasets. Integrated SHAP-based explainability provides interpretable feature importance rankings for each prediction, offering a practical and trustworthy solution for securing critical industrial infrastructure.
+ER  - 
+
+TY  - JOUR
+T1  - Interpretable intrusion detection for IoT security: A SHAP-enhanced NGBoost model
+AU  - Dong, Jingnan
+AU  - Chen, Haolei
+AU  - Shen, Shigen
+AU  - Xu, Huibin
+AU  - Liu, Zhiquan
+JO  - Computer Networks
+VL  - 275
+SP  - 111937
+PY  - 2026
+DA  - 2026/02/01/
+SN  - 1389-1286
+DO  - https://doi.org/10.1016/j.comnet.2025.111937
+UR  - https://www.sciencedirect.com/science/article/pii/S1389128625009028
+KW  - Intrusion detection system
+KW  - Internet of Things
+KW  - Cybersecurity
+KW  - Machine learning
+KW  - XAI
+AB  - As the Internet of Things evolves rapidly, network security risks have become more pronounced and difficult to mitigate, and intrusion detection systems have become a key defense. Despite the extensive use of both deep learning and traditional machine learning techniques in recent intrusion detection research, the issue of limited model interpretability remains unresolved. In particular, deep learning models are frequently criticized for their “black-box” nature, as their non-transparent decision-making processes hinder effective security auditing and complicate the tracing of attack behaviors. In addition, the existing machine learning-based intrusion detection methods are still insufficient in terms of model novelty and interpretability. To overcome the limitations outlined above, this paper presents an interpretable intrusion detection method-NGSHAP-IDS, which uses NGBoost as a classifier to achieve high-performance traffic multi-classification. At the same time, the SHAP interpretation framework is introduced to reveal feature contributions and improve decision transparency, while the NGBoost uncertainty analysis module quantitatively assesses prediction confidence to enhance understanding and trust in model behavior. Experimental results on three typical IoT intrusion detection datasets, UNSW-NB15, CICIDS2017, and N-BaIoT, show that NGSHAP-IDS outperforms existing mainstream baseline methods regarding detection performance and interpretability.
+ER  - 
+
+TY  - JOUR
+T1  - Recent endeavors in machine learning-powered intrusion detection systems for the Internet of Things
+AU  - Manivannan, D.
+JO  - Journal of Network and Computer Applications
+VL  - 229
+SP  - 103925
+PY  - 2024
+DA  - 2024/09/01/
+SN  - 1084-8045
+DO  - https://doi.org/10.1016/j.jnca.2024.103925
+UR  - https://www.sciencedirect.com/science/article/pii/S1084804524001024
+KW  - Internet of Things
+KW  - Intrusion detection
+KW  - Cybersecurity
+KW  - Data imbalance problem
+KW  - Over-sampling
+KW  - Under-sampling
+KW  - Synthetic data generation
+KW  - Machine learning
+KW  - Deep learning
+AB  - The significant advancements in sensors and other resource-constrained devices, capable of collecting data and communicating wirelessly, are poised to revolutionize numerous industries through the Internet of Things (IoT). Sectors such as healthcare, energy, education, transportation, manufacturing, military, and agriculture stand to benefit. IoT is expected to play a crucial role in implementing both Industry 4.0 and its successor, Industry 5.0. IoT relies on data collected by sensors from various points, shared over wireless or wired networks, making it more vulnerable to attacks. Consequently, addressing privacy and security concerns is of paramount importance for the widespread adoption of IoT across industries. Recognizing the pivotal role of IoT security, recent years have witnessed a marked upswing in publications dedicated to leveraging Machine Learning techniques for intrusion detection within the IoT framework. This paper embarks on a comprehensive endeavor to classify and characterize the myriad of intrusion detection methodologies that have emerged through the fusion of Machine Learning and IoT security. Serving as a timely and insightful review, this survey is not only of immense value to seasoned researchers immersed in this dynamic field but also serves as an invaluable resource for newcomers eager to contribute to the enhancement of IoT security. This paper sets itself apart from existing surveys by placing particular emphasis on recent advancements in machine learning-based intrusion detection across various IoT domains. Unlike previous surveys, it comprehensively explores papers published within the past five years, encompassing a wide range of dimensions within this field. These dimensions include, but are not limited to, medical IoT, agricultural IoT, industrial IoT, Fog/Edge IoT, Intelligent Transportation Systems, Smart Home Networks, and more. By meticulously outlining the diverse machine learning-based intrusion detection methods found in the literature, this survey not only captures the current landscape but also provides a roadmap for future research endeavors. This roadmap aims to strengthen the security framework of the rapidly expanding IoT ecosystem.
+ER  - 
+
+TY  - JOUR
+T1  - TF-SAGE: Trust Filtered Graph Learning for Stable Internet of Things Intrusion Detection under Adversarial Attacks
+AU  - Shieh, Chin-Shiuh
+AU  - Nguyen, Thanh-Lam
+AU  - Nguyen, Thanh-Tuan
+AU  - Nguyen, Xuan-Huy
+AU  - Le, Chau-Tan-Phat
+AU  - Horng, Mong-Fong
+JO  - Computers, Materials and Continua
+VL  - 89
+IS  - 2
+PY  - 2026
+DA  - 2026/01/01/
+SN  - 1546-2218
+DO  - https://doi.org/10.32604/cmc.2026.084993
+UR  - https://www.sciencedirect.com/science/article/pii/S1546221826008659
+KW  - Internet of Things intrusion detection
+KW  - graph neural networks
+KW  - adversarial stability
+KW  - trust filtered graph construction
+KW  - uncertainty calibration
+KW  - feature space adversarial attack
+KW  - graph space adversarial attack
+AB  - Internet of Things (IoT) intrusion detection systems face increasing pressure from adversarial attacks that can manipulate not only feature vectors but also the relational structure on which graph based models rely. This paper proposes Trust Filtered GraphSAGE (TF-SAGE), a graph based intrusion detection system (IDS) pipeline in which edges are assigned trust scores, filtered before message passing, and coupled with uncertainty aware inference to reduce overconfident decisions under unstable neighborhoods. The model is evaluated on NF-ToN-IoT-v2 as the main benchmark and CICIIoT2025 as an independent confirmation benchmark under the same FSAA and GSAA evaluation protocol. The results show that TF-SAGE is not the top clean score model, yet it maintains substantially stronger stability under attack: on NF-ToN-IoT-v2, it reaches clean macro averaged F1 (Macro-F1) 0.9789, retains 0.9776 under Feature Space Adversarial Attack (FSAA), and achieves 0.9048 with attack success rate (ASR) 0.0941 under GSAA, while the graph baselines degrade more severely. Evidence from calibration and neighborhood recovery further indicates that these gains are mechanistically grounded rather than reducible to a single summary score. These findings position TF-SAGE as a practical resilience oriented design direction for IoT intrusion detection based on graph neural networks (GNNs).
+ER  - 
+
+TY  - JOUR
+T1  - SHAP-based intrusion detection in IoT networks using quantum neural networks on IonQ hardware
+AU  - Rajkumar, K
+AU  - Shalinie, S. Mercy
+JO  - Journal of Parallel and Distributed Computing
+VL  - 204
+SP  - 105133
+PY  - 2025
+DA  - 2025/10/01/
+SN  - 0743-7315
+DO  - https://doi.org/10.1016/j.jpdc.2025.105133
+UR  - https://www.sciencedirect.com/science/article/pii/S0743731525001005
+KW  - Explainable AI
+KW  - Quantum neural network
+KW  - Software defined networking
+KW  - Internet-of-Things
+KW  - Distributed-denial-of-service
+AB  - Securing IoT networks against cyber-attacks, especially Distributed Denial of Service (DDoS) attacks, is a growing challenge due to their ability to disrupt services and overwhelm network resources. This study introduces a novel post-processing methodology that integrates Explainable AI (XAI) with Quantum Neural Networks (QNN) to enhance the interpretability of DDoS attack detection. We utilize the CICFlowMeter tool for feature extraction, processing bidirectional network traffic data and generating up to 87 distinct features. Notably, the CICFlowMeter removes potentially tampered features such as IP addresses and ports to prevent manipulation, addressing the limitations associated with the use of these features in the presence of attackers. After a QNN generates expectation values for a given input, SHAP (SHapley Additive exPlanations) values are applied to interpret the contributions of individual features in the decision-making process. Although the QNN output indicates whether a network flow is benign or malicious, the quantum model's complexity makes it difficult to interpret. By using SHAP values, we identify which features such as IP addresses, ports, and traffic patterns significantly influence the QNN’s classification, providing human-understandable explanations for the model's predictions. For evaluation, we used the CIC-IoT 2022and proposed SDN-DDoS24 datasets, with SDN-DDoS24 outperforming others when integrated with the proposed methodology. The QNN was implemented on IonQ quantum hardware through Amazon Braket, achieving an expectation value of 0.98 with a low latency of 113 milliseconds, making it suitable for applications requiring both precision and speed. This study demonstrates that integrating XAI with QNN not only improves DDoS attack detection accuracy but also enhances transparency, making the model more trustworthy for real-world cybersecurity applications. By offering clear explanations of model behavior, the approach ensures that security experts can make informed decisions based on the quantum-enhanced detection system, improving its reliability and usability in dynamic network environments.
+ER  - 
+
+TY  - JOUR
+T1  - An explainable and adaptive Internet of Things intrusion detection system supported by Large Language Models
+AU  - Huang, Yunfan
+AU  - Ma, Maode
+AU  - Raymond, Wong Jee Keen
+AU  - Chow, Chee-Onn
+JO  - Engineering Applications of Artificial Intelligence
+VL  - 163
+SP  - 112911
+PY  - 2026
+DA  - 2026/01/01/
+SN  - 0952-1976
+DO  - https://doi.org/10.1016/j.engappai.2025.112911
+UR  - https://www.sciencedirect.com/science/article/pii/S0952197625029422
+KW  - Intrusion Detection System
+KW  - Internet of Things
+KW  - Denoising Convolutional Autoencoder
+KW  - Large Language Models
+KW  - Retrieval-Augmented Generation
+KW  - Explainable artificial intelligence
+AB  - To address the increasing threats targeting Internet of Things (IoT) networks, the development of IoT Intrusion Detection Systems (IDS) has accelerated in recent years. However, existing IDSs often rely on manually labeled data and lack explainability, limiting their adaptability and practical deployment. This paper proposes an Explainable and Adaptive Internet of Things Intrusion Detection System (EADL-IDS) that combines a Denoising Convolutional Autoencoder (DCAE) for unsupervised binary anomaly detection with Large Language Models (LLMs) for multi-class attack interpretation via Retrieval-Augmented Generation (RAG). Compared to prior machine learning and deep learning based IDSs, EADL-IDS eliminates the need for labeled data while achieving higher detection accuracy. Unlike conventional LLM-based IDSs, it integrates a more effective Deep Neural Network (DNN) backbone and structured knowledge retrieval to improve explainability and reduce inference delay. Experiments on the Network Security Laboratory - Knowledge Discovery and Data Mining (NSL-KDD), Canadian Institute for Cybersecurity Internet of Things 2023 (CIC-IoT-2023), and Army Cyber Institute Internet of Things Network Traffic Dataset 2023 (ACI-IoT-2023) datasets show that EADL-IDS achieves over 95% binary accuracy and over 85% multi-class accuracy without supervision, offering a scalable and robust solution for IoT security.
+ER  - 
+
+TY  - JOUR
+T1  - An interpretable deep learning framework for intrusion detection in industrial Internet of Things
+AU  - Ahmad, Jawad
+AU  - Latif, Shahid
+AU  - Khan, Imdad Ullah
+AU  - Alshehri, Mohammed S.
+AU  - Khan, Muhammad Shahbaz
+AU  - Alasbali, Nada
+AU  - Jiang, Weiwei
+JO  - Internet of Things
+VL  - 33
+SP  - 101681
+PY  - 2025
+DA  - 2025/09/01/
+SN  - 2542-6605
+DO  - https://doi.org/10.1016/j.iot.2025.101681
+UR  - https://www.sciencedirect.com/science/article/pii/S2542660525001957
+KW  - Cybersecurity
+KW  - Explainability
+KW  - Gated recurrent unit
+KW  - Industrial Internet of Things
+KW  - Intrusion detection
+AB  - The Industrial Internet of Things (IIoT) has revolutionized smart industries by optimizing industrial operations and accelerating the decision-making process. However, its inherently distributed architecture presents complex and evolving security threats. Traditional machine learning (ML) and deep learning (DL)-based intrusion detection systems (IDSs) often lack interpretability, which undermines their trustworthiness in critical IIoT environments. To overcome these limitations, we propose XGRU-IDS, an explainable hybrid DL-based IDS that combines the strengths of the Extra Trees Classifier (ETC) for feature selection and Gated Recurrent Units (GRU) for sequential attack detection. The ETC enhances model input quality by identifying the most influential features, while the GRU processes temporal dependencies to detect sophisticated intrusion patterns. Explainability is ensured through SHapley Additive exPlanations (SHAP), which offer class-wise insights via summary plots, feature importance scores, and force plots. XGRU-IDS is evaluated on the multiclass CICIoT2023 dataset, which covers all 34 attack types. It achieves 97.56% accuracy, outperforming recent state-of-the-art DL and explainable IDS approaches. This work demonstrates that high detection accuracy can coexist with transparency, providing a robust and trustworthy IDS solution for resource-constrained IIoT networks.
+ER  - 
+
+TY  - JOUR
+T1  - Cognitive neural synthesis for Industrial Internet of Things security control and intrusion detection
+AU  - Alwabli, Abdullah
+JO  - Journal of Engineering Research
+VL  - 14
+IS  - 3
+SP  - 2975
+EP  - 2986
+PY  - 2026
+DA  - 2026/09/01/
+SN  - 2307-1877
+DO  - https://doi.org/10.1016/j.jer.2026.05.021
+UR  - https://www.sciencedirect.com/science/article/pii/S2307187726002075
+KW  - Industrial Internet of Things (IIoT)
+KW  - Intrusion Detection
+KW  - Cognitive Neural Synthesis (CNS)
+KW  - Transformer Models
+KW  - GRU
+KW  - DenseNet
+AB  - High-density Industrial Internet of Things (IIoT) devices have increased security risks, especially regarding risks of intrusions and protection against threats in real time. Static approaches cannot address the scale issues, the imbalance in aspects of the IIoT traffic, and the inherent intricate structure that is impossible for conventional algorithms to decipher independently and is better suited for modern security requirements. In this paper, we develop a novel architecture known as the Cognitive Neural Synthesis (CNS) for improving intrusion detection in IIoT systems. Deep learning procedures involve Transformer models for self-attention, Gated Recurrent Unit (GRU) for temporal dependency, and DenseNet, solving the weaknesses of classic and isolated deep learning models. In this study, the performance of the proposed CNS Framework was assessed using three standard datasets, such as NSL-KDD, CICIDS2017, and TON_IoT, to generalize the proposed framework for different IIoT scenarios. The data collected was normalized, and while both the oversampling and under-sampling techniques were implemented in a hybrid manner to solve the class imbalance problem, the feature extraction used included Mutual Information (MI) and Gradient Boosting (GB). The performance of the model was benchmarked against the previous approaches, such as the convolutional neural networks (CNNs), recurrent neural networks (RNNs), and the traditional classifiers, such as the support vector machine (SVM) and Decision Tree (DT), in terms of accuracy, recall, F1-score, and the area under the curve (AUC). The proposed CNS Framework was significantly more accurate in training (99.1) and validation (98.5) on NSL-KDD. On the CICIDS2017 dataset, the proposed framework achieved strong ROC-AUC performance, demonstrating robust intrusion detection capability. Also, this framework had low training time and scalability, enabling its application to real-world IIoT systems. The CNS Framework is sufficient to address securitization motives associated with IIoT threats and vulnerabilities by providing CNS architectural elements that enable a highly competent, adaptable, and efficient ID mechanism. The results presented herein suggest the potential of advanced hybrid deep learning architectures to enhance the resilience and reliability of IIoT networks.
+ER  - 
+
+TY  - JOUR
+T1  - Interpretable intrusion detection for next generation of Internet of Things
+AU  - Djenouri, Youcef
+AU  - Belhadi, Asma
+AU  - Srivastava, Gautam
+AU  - Lin, Jerry Chun-Wei
+AU  - Yazidi, Anis
+JO  - Computer Communications
+VL  - 203
+SP  - 192
+EP  - 198
+PY  - 2023
+DA  - 2023/04/01/
+SN  - 0140-3664
+DO  - https://doi.org/10.1016/j.comcom.2023.03.005
+UR  - https://www.sciencedirect.com/science/article/pii/S0140366423000841
+KW  - Intrusion detection
+KW  - XAI
+KW  - NG-IoT
+KW  - Deep learning
+AB  - This paper presents a new framework for intrusion detection in the next-generation Internet of Things. MinMax normalization strategy is used to collect and preprocess data. The Marine Predator algorithm is then used to select relevant features to be used in the learning process. The selected features are then trained with an advanced and state-of-the-art recurrent neural network that includes an attention mechanism. Finally, Shapely values are calculated to determine how much each feature contributes to the final output. The dataset NSL-KDD was used for intensive simulations. The results show the advantages of the proposed system as well as its superiority over state-of-the-art methods. In fact, the proposed solution achieved a rate of more than 94% for both true negative and true position, while the rates of the existing solutions are below 90% for the challenging NSL-KDD datasets.
+ER  - 
+
+TY  - JOUR
+T1  - Enhanced Intrusion Detection System Using Hybrid-Inspired Algorithms and Conditional Generative Adversarial Networks for Internet of Things Security
+AU  - Kareem, Shahab Wahhab
+JO  - Egyptian Informatics Journal
+VL  - 31
+SP  - 100763
+PY  - 2025
+DA  - 2025/09/01/
+SN  - 1110-8665
+DO  - https://doi.org/10.1016/j.eij.2025.100763
+UR  - https://www.sciencedirect.com/science/article/pii/S1110866525001562
+KW  - Intrusion detection system
+KW  - Conditional generative adversarial networks
+KW  - Bio-inspired algorithms
+KW  - Synthetic data generation
+KW  - Feature selection optimization
+AB  - This research proposes a new Intrusion Detection System architecture that aims at improving the protection of IoT through the integration of multiple techniques. The system utilizes a dataset called Bot-IoT that contains unbalanced data, to develop a stable Intrusion Detection System. The methodology is divided into three stages: data pre-processing, synthetic data generation and bio-inspired hybrid features selection. The first process includes cleaning, encoding as well as scaling the data set for the machine learning algorithms such as Extreme Gradient Boosting (XGBoost), Light Gradient Boosting Machine, Deep Neural Network, Support Vector Machine, and Decision Tree to be affected. The second stage involves the use of a novel architecture of a Conditional Generative Adversarial Network, with a two-discriminator structure to enhance the generation of synthetic data that will improve the balance and the overall quality of the dataset used for training. It is described how the validity of the synthetic data is assessed statistically, and how the generated data affects different models of machine learning. The last step uses meta-heuristic bio-hybrid algorithms for selecting features. The two methods of crocodile hunting search and bee optimization are integrated with Recursive Feature Elimination to select superior features from the dataset used in the experiment. The integration of these models allows for achieving the highest levels of detection with a minimum of false positives. The research advances the field of artificial intelligence by enhancing Conditional Generative Adversarial Networks (CGAN) with a two-discriminator architecture for synthetic data generation, coupled with a novel hybrid feature selection algorithm. This AI innovation is applied to the development of an Intrusion Detection System (IDS) aimed at improving the cybersecurity of Internet of Things (IoT) networks.“
+ER  - 
+
+TY  - JOUR
+T1  - AID4I: An Intrusion Detection Framework for Industrial Internet of Things Using Automated Machine Learning
+AU  - Sezgin, Anıl
+AU  - Boyacı, Aytuğ
+JO  - Computers, Materials and Continua
+VL  - 76
+IS  - 2
+SP  - 2121
+EP  - 2143
+PY  - 2023
+DA  - 2023/08/30/
+SN  - 1546-2218
+DO  - https://doi.org/10.32604/cmc.2023.040287
+UR  - https://www.sciencedirect.com/science/article/pii/S1546221823001583
+KW  - Automated machine learning
+KW  - intrusion detection system
+KW  - industrial internet of things
+KW  - parameter optimization
+AB  - By identifying and responding to any malicious behavior that could endanger the system, the Intrusion Detection System (IDS) is crucial for preserving the security of the Industrial Internet of Things (IIoT) network. The benefit of anomaly-based IDS is that they are able to recognize zero-day attacks due to the fact that they do not rely on a signature database to identify abnormal activity. In order to improve control over datasets and the process, this study proposes using an automated machine learning (AutoML) technique to automate the machine learning processes for IDS. Our ground-breaking architecture, known as AID4I, makes use of automatic machine learning methods for intrusion detection. Through automation of preprocessing, feature selection, model selection, and hyperparameter tuning, the objective is to identify an appropriate machine learning model for intrusion detection. Experimental studies demonstrate that the AID4I framework successfully proposes a suitable model. The integrity, security, and confidentiality of data transmitted across the IIoT network can be ensured by automating machine learning processes in the IDS to enhance its capacity to identify and stop threatening activities. With a comprehensive solution that takes advantage of the latest advances in automated machine learning methods to improve network security, AID4I is a powerful and effective instrument for intrusion detection. In preprocessing module, three distinct imputation methods are utilized to handle missing data, ensuring the robustness of the intrusion detection system in the presence of incomplete information. Feature selection module adopts a hybrid approach that combines Shapley values and genetic algorithm. The Parameter Optimization module encompasses a diverse set of 14 classification methods, allowing for thorough exploration and optimization of the parameters associated with each algorithm. By carefully tuning these parameters, the framework enhances its adaptability and accuracy in identifying potential intrusions. Experimental results demonstrate that the AID4I framework can achieve high levels of accuracy in detecting network intrusions up to 14.39% on public datasets, outperforming traditional intrusion detection methods while concurrently reducing the elapsed time for training and testing.
+ER  - 
+
+TY  - JOUR
+T1  - Adaptable, incremental, and explainable network intrusion detection systems for internet of things
+AU  - Cerasuolo, Francesco
+AU  - Bovenzi, Giampaolo
+AU  - Ciuonzo, Domenico
+AU  - Pescapè, Antonio
+JO  - Engineering Applications of Artificial Intelligence
+VL  - 144
+SP  - 110143
+PY  - 2025
+DA  - 2025/03/15/
+SN  - 0952-1976
+DO  - https://doi.org/10.1016/j.engappai.2025.110143
+UR  - https://www.sciencedirect.com/science/article/pii/S0952197625001435
+KW  - Explainable artificial intelligence
+KW  - Network intrusion detection system
+KW  - Class incremental learning
+KW  - Domain incremental learning
+KW  - Internet of things
+KW  - Deep learning
+AB  - The growing adoption of Internet of Things (IoT) devices expands the cybersecurity landscape and complicates the protection of IoT environments. Therefore, Network Intrusion Detection Systems (NIDSs) have become essential. They are increasingly using Machine and Deep Learning (ML and DL) techniques for detecting and mitigating sophisticated cyber threats. However, the black-box nature of these systems hinders adoption, emphasizing the need for eXplainable Artificial Intelligence (XAI) to clarify decision-making. Additionally, IoT networks require adaptable NIDSs integrating new traffic types without retraining. This study integrates XAI with Class Incremental Learning (CIL) and Domain Incremental Learning (DIL) to improve NIDS transparency and adaptability. This work focuses on training NIDSs with traffic from a source network and extending it to a target network. For the sake of generalization, three recent and publicly available IoT security datasets are leveraged. Each dataset is collected in a different network setup and includes different attacks and benign profiles. Key findings include: (i) NIDSs perform effectively within the source network (>79% F1 score) but poorly in the target one (33% F1 score at least); (ii) adapting NIDSs incrementally is highly dependent on the source network traffic, with richer traffic complicating the adaptation. Incremental techniques help in adapting NIDSs (>71% F1 score), with Fine-Tuning with Memory (FT-Mem) excelling for complex source networks and Bias Correction (BiC) for simpler ones; (iii) in terms of XAI, traffic characteristics significantly influence classification outcomes, and NIDS decisions are not based on minimal-distance logic.
+ER  - 
+
+TY  - JOUR
+T1  - Explainable meta-learning for few-shot and zero-day intrusion detection in IoT networks
+AU  - Boulkhiout, Youssef
+AU  - Goudjil, Lakhdar
+AU  - Balbal, Samir
+AU  - Nasri, Khaled
+JO  - Internet of Things
+VL  - 40
+SP  - 102144
+PY  - 2026
+DA  - 2026/11/01/
+SN  - 2542-6605
+DO  - https://doi.org/10.1016/j.iot.2026.102144
+UR  - https://www.sciencedirect.com/science/article/pii/S254266052600274X
+KW  - Intrusion detection
+KW  - Internet of Things
+KW  - Meta-learning
+KW  - Few-shot learning
+KW  - Explainable AI
+AB  - Machine-learning intrusion detection systems (IDS) for the Internet of Things (IoT) struggle with rare attack families and unseen (zero-day) threats, while opaque decisions hinder analyst trust. We present a reproducible framework combining optimization- and metric-based meta-learning with quantitative explainability evaluation for few-shot and zero-day intrusion detection. Seven meta-learners–MAML, FOMAML, Reptile, Meta-SGD, ANIL, BOIL, and Prototypical Networks–are compared with LightGBM and 1-D CNN baselines on ASEADOS-SDN-IoT, RT-IoT2022, and UNSW-NB15. Experiments employ a train/test leakage-free protocol with stratified 70/10/20 splits, ANOVA selection of 30 features, and three-threshold SMOTE rebalancing, all fitted on the training split only; the documented exception is that the label-supervised feature selector also sees the labels of withheld zero-day families. Zero-day generalization is assessed through episodic K=20-shot classification of withheld attack families and model-agnostic open-set novelty detection. SHAP and LIME explain every model, with explanation quality evaluated using eight metrics. Prototypical Networks achieve the strongest episodic macro-F1 (0.75), outperforming gradient-based variants (0.07–0.49), or 0.43-0.53 when predictions are restricted to episode classes. However, LightGBM and Meta-SGD achieve open-set AUROC values up to 0.997. Theoretical analysis explains this distinction: prototypes require no class-specific parameters, whereas distance- and ReLU-based softmax confidence can grow away from the data. Adapted meta-learners infer in under 0.75 ms per 1000 flows, delivering substantial CPU speedups. SHAP offers greater faithfulness and sparsity, whereas LIME achieves lower infidelity; explainer agreement remains moderate (0.47–0.58). The complete pipeline and artefacts are publicly released.
+ER  - 
+
+TY  - JOUR
+T1  - Intelligent approaches toward intrusion detection systems for Industrial Internet of Things: A systematic comprehensive review
+AU  - Nuaimi, Mudhafar
+AU  - Fourati, Lamia Chaari
+AU  - Hamed, Bassem Ben
+JO  - Journal of Network and Computer Applications
+VL  - 215
+SP  - 103637
+PY  - 2023
+DA  - 2023/06/01/
+SN  - 1084-8045
+DO  - https://doi.org/10.1016/j.jnca.2023.103637
+UR  - https://www.sciencedirect.com/science/article/pii/S1084804523000565
+KW  - Internet of Things (IoT)
+KW  - Industrial IoT (IIoT)
+KW  - Intrusion Detection System (IDS)
+KW  - Artificial Intelligence (AI)
+KW  - Industry 4.0
+AB  - Recently years, we have seen the exponential upgrowth of the Industrial Internet of Things (IIoT), which brings significant benefits to our daily lives, industry, and society. The common idea behind the IIoT is to connect digital devices and services with physical systems using sensors and actuators. The IIoT output a very enormous amount of data through resource-constrained devices (sensors). However, due to the heterogeneity of these devices and their limited resources, they are exposed to a multifariousness of threats that jeopardize IIoT’s ability to provide seamless operations to enterprises. Therefore, there is an urgent need to develop efficient security approaches to combat these threats and protect IIoT systems. To this end, some intrusion detection systems (IDS) have been enhanced in recent years. With the advent of intelligent approaches (IAs), most IDSs are based on Machine Learning (ML) or Deep Learning approaches and institutions are incorporating accurate IAs techniques in their real-world applications. Therefore, we survey recent efforts in the literature related to intrusion detection in IIoT, focusing on ML algorithms. We divide them into three categories: Agent Placement Strategy, Detection Method, and Security Problem. We pose a number of open questions and suggest some research directions.
+ER  - 
